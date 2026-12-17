@@ -1,0 +1,10 @@
+[package]
+name = "invisibar"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description.workspace = true
+build = "build.rs"
+
+[dependencies]
+shared = { path = "../shared" }

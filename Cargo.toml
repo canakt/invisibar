@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+members = ["shared", "hook", "app", "harness"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "A tiny, fast way to make the Windows 11 taskbar transparent."
+
+[profile.release]
+opt-level = "z"
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true

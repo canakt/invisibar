@@ -1,0 +1,13 @@
+[package]
+name = "invisibar_hook"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Invisibar taskbar hook"
+build = "build.rs"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+shared = { path = "../shared" }
